@@ -1,7 +1,6 @@
 # Employee Management System
 
 **Student Name:** Mohamed Mahmoud Farouk  
-**Student ID:** 2302009
 
 ## Description
 
