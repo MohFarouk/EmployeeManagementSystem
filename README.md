@@ -1,21 +1,19 @@
 # Employee Management System
 
-**Student Name:** Mohamed Mahmoud Farouk  
+University assignment by Mohamed Mahmoud Farouk.
 
-## Description
-
-A Java employee management system demonstrating object-oriented programming concepts, including inheritance, polymorphism, encapsulation, an enum, and associations between departments and employees.
+A Java employee management system built as a university assignment to practice object-oriented programming concepts, including inheritance, polymorphism, abstraction and encapsulation.
 
 ## Classes
 
-- `Employee` — Abstract parent class containing shared employee details and the `calculateSalary()` method.
-- `CommissionEmployee` — Employee with a base salary and commission on sales.
-- `MonthlyEmployee` — Employee receiving a fixed monthly salary.
-- `HourlyEmployee` — Employee paid by the hour, with overtime above 40 hours paid at 1.5 times the regular hourly rate.
-- `Department` — Manages employees and calculates total payroll.
-- `Gender` — Enum representing employee gender.
-- `Main` — Demonstrates the system using sample data.
-- `MainTest` — Runs executable tests using Java assertions.
+- `Employee`: Abstract parent class containing shared employee details and the `calculateSalary()` method.
+- `CommissionEmployee`: Employee with a base salary and commission on sales.
+- `MonthlyEmployee`: Employee receiving a fixed monthly salary.
+- `HourlyEmployee`: Employee paid by the hour, with overtime above 40 hours paid at 1.5 times the regular rate.
+- `Department`: Manages employees and calculates total payroll.
+- `Gender`: Enum representing employee gender.
+- `Main`: Demonstrates the system using sample data.
+- `MainTest`: Runs executable tests using Java assertions.
 
 ## Requirements
 
@@ -41,10 +39,6 @@ Run the tests:
 java -ea -cp out MainTest
 ```
 
-## GitHub Repository
-
-[Employee Management System](https://github.com/MohFarouk/EmployeeManagementSystem)
-
 ## Note
 
-The implementation was prepared based on the class names and project structure provided in the assignment instructions. The original UML diagram should be checked to verify that all attributes, method signatures, access modifiers, and relationships match the required design.
+The implementation was prepared based on the class names and project structure provided in the assignment.
